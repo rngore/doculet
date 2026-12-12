@@ -19,4 +19,4 @@ People waste valuable time manually organizing, identifying, searching for and a
 > Doculet is currently under active development, and its features are being continuously improved.
 
 > [!TIP]
-> ![Doclet demonstration](https://youtu.be/EH0FHGQ4Xy0)
+> (https://youtu.be/EH0FHGQ4Xy0)
