@@ -1,4 +1,5 @@
 <img width="1600" height="500" alt="Doculet" src="https://github.com/user-attachments/assets/150813c6-2732-4965-b2ec-7c432887a3cb" />
+
 ## What is Doculet? 
 An iOS document management application designed to make document organization and preparation effortless.
 Doculet intelligently recognizes, categorizes, renames and organizes documents, allowing users to create collections for important real-world requirements.
