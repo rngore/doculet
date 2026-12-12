@@ -1,0 +1,87 @@
+{
+  "templates": [
+    {
+      "id": "india.passport.fresh.adult.normal.birth-citizen",
+      "name": "Indian Passport Application",
+      "purpose": "Fresh Passport · Adult · Normal",
+      "country": "India",
+      "application": "Fresh Passport",
+      "applicant": "Adult",
+      "scheme": "Normal",
+      "applicantCategory": "Ordinary Indian citizen by birth",
+      "sourceName": "Passport Seva, Ministry of External Affairs",
+      "sourceURL": "https://www.passportindia.gov.in/psp/ListDocuments",
+      "lastReviewed": "2026-12-12",
+      "disclaimer": "This locally stored checklist summarizes Passport Seva guidance. The Passport Office may request additional documents based on current instructions and your circumstances. Check the linked official guidance before applying.",
+      "requirements": [
+        {
+          "id": "india.passport.fresh.adult.normal.dob-proof",
+          "name": "Date of birth proof",
+          "description": "Establish your complete date of birth with one acceptable document. Birth certificates and qualifying school certificates are alternatives, not separate requirements.",
+          "applicability": "mandatory",
+          "acceptedDocumentTypeIdentifiers": ["birthCertificate", "class10PassingCertificate", "transferCertificate", "schoolLeavingCertificate", "panCard", "drivingLicence", "voterID"],
+          "sourceURL": "https://www.passportindia.gov.in/psp/ListDOB",
+          "acceptedAliases": ["Date of birth certificate", "Matriculation certificate", "School certificate showing precise date of birth"],
+          "alternativeGroups": ["one-eligible-document-with-complete-date-of-birth"],
+          "specialConditions": ["For the listed legacy alternatives, the document must show the applicant’s precise complete date of birth. Check current Passport Seva guidance for applicable date-of-birth rules."],
+          "allowDocumentReuse": false
+        },
+        {
+          "id": "india.passport.fresh.adult.normal.present-address",
+          "name": "Present address proof",
+          "description": "Provide one accepted proof for your current residential address. Historical addresses are handled separately in the application.",
+          "applicability": "mandatory",
+          "acceptedDocumentTypeIdentifiers": ["aadhaarCard", "utilityBill", "voterID", "rentalAgreement", "passbook"],
+          "acceptedAliases": ["Electricity bill", "Water bill", "Telephone bill", "Gas connection proof", "Bank photo passbook", "e-Aadhaar"],
+          "alternativeGroups": ["one-proof-for-current-address"],
+          "specialConditions": ["Bills, rent agreements, and bank passbooks are subject to the eligibility conditions in Passport Seva’s current document list. Aadhaar is subject to successful database validation."],
+          "allowDocumentReuse": true
+        },
+        {
+          "id": "india.passport.fresh.adult.normal.identity-evidence",
+          "name": "Identity evidence",
+          "description": "Keep identity evidence available for the applicable verification process. The relevant Passport Office may confirm what is needed for your application.",
+          "applicability": "conditional",
+          "acceptedDocumentTypeIdentifiers": ["aadhaarCard", "voterID", "panCard", "drivingLicence"],
+          "acceptedAliases": ["Photo identity proof"],
+          "alternativeGroups": ["identity-evidence-as-requested"],
+          "specialConditions": ["This is conditional guidance, not a universally required separate attachment for every adult fresh application."],
+          "allowDocumentReuse": true
+        },
+        {
+          "id": "india.passport.fresh.adult.normal.non-ecr",
+          "name": "Non-ECR eligibility evidence",
+          "description": "Add qualifying evidence only if you are eligible for Non-ECR status and wish to claim it.",
+          "applicability": "conditional",
+          "acceptedDocumentTypeIdentifiers": ["class10PassingCertificate", "class12PassingCertificate", "degreeCertificate", "diplomaCertificate"],
+          "acceptedAliases": ["Matriculation pass certificate", "Class X pass certificate", "Class XII pass certificate"],
+          "alternativeGroups": ["one-qualifying-non-ecr-evidence-when-applicable"],
+          "specialConditions": ["Education is one qualifying route; Passport Seva lists other eligibility routes and their conditions. A generic marksheet is not automatically treated as proof of passing."],
+          "allowDocumentReuse": true
+        },
+        {
+          "id": "india.passport.fresh.adult.normal.application-reference",
+          "name": "Application reference number",
+          "description": "Keep your application reference number with the collection when available.",
+          "applicability": "optional",
+          "acceptedDocumentTypeIdentifiers": ["doculet.applicationReference"],
+          "acceptedAliases": ["ARN", "Application receipt"],
+          "alternativeGroups": ["application-reference-when-issued"],
+          "specialConditions": ["Not required before an application has been submitted."],
+          "allowDocumentReuse": false
+        },
+        {
+          "id": "india.passport.fresh.adult.normal.appointment-confirmation",
+          "name": "Appointment confirmation",
+          "description": "Keep the appointment confirmation when an appointment is booked.",
+          "applicability": "optional",
+          "acceptedDocumentTypeIdentifiers": ["doculet.appointmentConfirmation", "doculet.appointmentReceipt"],
+          "acceptedAliases": ["Passport appointment receipt", "Appointment confirmation"],
+          "alternativeGroups": ["appointment-record-when-booked"],
+          "specialConditions": ["Not required until an appointment is booked."],
+          "allowDocumentReuse": false
+        }
+      ]
+    }
+  ]
+}
