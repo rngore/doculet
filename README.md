@@ -3,7 +3,7 @@
 ## What is Doculet? 
 An iOS document management application designed to make document organization and preparation effortless.
 Doculet intelligently recognizes, categorizes, renames and organizes documents, allowing users to create collections for important real-world requirements.
-### Features:
+#### Features:
 - Smart document recognition and classification
 - Automatic document organization
 - Custom document categories
@@ -11,3 +11,4 @@ Doculet intelligently recognizes, categorizes, renames and organizes documents, 
 - Automatic vault-to-collection matching
 - Document export and sharing
 Built with SwiftUI and native Apple frameworks.
+
