@@ -12,3 +12,5 @@ Doculet intelligently recognizes, categorizes, renames and organizes documents, 
 - Document export and sharing
 Built with SwiftUI and native Apple frameworks.
 
+## What problem does it solve? 
+People waste valuable time manually organizing, identifying, searching for and assembling documents for different real-world purposes. Doculet simplifies this process through intelligent document recognition, centralized organization and automated requirement-based document matching. Doculet doesn't just store documents. It helps people understand what they have, what they need and what is missing, so their documents are ready when they need them.
