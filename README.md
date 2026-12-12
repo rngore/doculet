@@ -16,7 +16,5 @@ Built with SwiftUI and native Apple frameworks.
 People waste valuable time manually organizing, identifying, searching for and assembling documents for different real-world purposes. Doculet simplifies this process through intelligent document recognition, centralized organization and automated requirement-based document matching. Doculet doesn't just store documents. It helps people understand what they have, what they need and what is missing, so their documents are ready when they need them.
 
 > [!NOTE]
-> Doculet is currently under active development, and its features are being continuously improved.
+> Doculet is currently under active development, and its features are being continuously improved. Take a look at the [demonstration video](https://youtu.be/EH0FHGQ4Xy0) to explore Doculet in action.
 
-> [!TIP]
-> [Demonstration](https://youtu.be/EH0FHGQ4Xy0)
